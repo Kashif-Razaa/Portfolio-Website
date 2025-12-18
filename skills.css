@@ -1,0 +1,406 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background-color: #121520;
+  color: #e6e9f0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+   animation: slide 0.7s ease;
+}
+@keyframes slide{
+      0%{
+        opacity: 0;
+        transform: translateX(100%);
+      }
+      100%{
+        opacity: 1;
+        transform: translateX(0%);
+      }
+}
+/* Header Start */
+header {
+  display: flex;
+  position: fixed;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 20px 40px;
+  z-index: 1000;
+  background-color: rgba(12, 15, 23, 0.8);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(42, 252, 133, 0.1);
+}
+nav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 30px;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+nav a {
+  color: #e6e9f0;
+  text-decoration: none;
+  position: relative;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+nav a:hover {
+  color: #2afc85;
+}
+nav a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #2afc85;
+  transition: width 0.3s ease;
+}
+nav a:hover::after {
+  width: 100%;
+}
+.menu-toggle {
+  display: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #e6e9f0;
+}
+.logo {
+  display: flex;
+  gap: 10px;
+  font-size: 1.5rem;
+  color: #e6e9f0;
+  font-weight: 700;
+  text-decoration: none;
+}
+.logo-icon {
+  color: #2afc85;
+  font-size: 2rem;
+}
+.logo-text {
+  background: linear-gradient(90deg, #e6e9f0 0%, #2afc85 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+/*=== Header End ===  */
+/* ==Hero Section Start== */
+.hero {
+  display: flex;
+  flex-direction: column;
+  transform: translateY(100px);
+  margin: 0;
+  height: 100vh;
+}
+p {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align:center ;
+  margin-top: 5%;
+}
+h1 {
+  color: #2afc85;
+  text-align: center;
+}
+.content {
+display: flex;
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%,-50%);
+margin-top: 10%;
+flex-direction: column;
+height: 80vh;
+width: 47%;
+}
+.content span{
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+.content h2{
+  text-align: center;
+  margin-bottom: 2%;
+}
+.skill{
+  display: flex;
+  justify-content: space-between;
+}
+.fill1{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill1::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: typing 4s linear forwards;
+}
+@keyframes typing{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 90%;
+  }
+}
+.fill2{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill2::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill2 4s linear forwards;
+}
+@keyframes fill2{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 75%;
+  }
+}
+.fill3{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill3::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill3 4s linear forwards;
+}
+@keyframes fill3{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 25%;
+  }
+}
+.fill4{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill4::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill4 4s linear forwards;
+}
+@keyframes fill4{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 90%;
+  }
+}
+.fill5{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill5::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill5 4s linear forwards;
+}
+@keyframes fill5{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 50%;
+  }
+}
+.fill6{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill6::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill6 4s linear forwards;
+}
+@keyframes fill6{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 80%;
+  }
+}
+.fill7{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill7::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill7 4s linear forwards;
+}
+@keyframes fill7{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 80%;
+  }
+}
+.fill8{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill8::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill8 4s linear forwards;
+}
+@keyframes fill8{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 50%;
+  }
+}
+.fill9{
+  position: relative;
+  top: 6px;
+  height: 7px;
+  width: 100%;
+  margin-bottom: 30px;
+  background-color: #151925;
+  border: 0.5px solid #2afc85;
+}
+.fill9::before{
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 6px;
+  width: 0;
+  border: none;
+  background-color: #2afc85;
+  animation: fill9 4s linear forwards;
+}
+@keyframes fill9{
+  0%,10%{
+    width: 0%;
+  }
+  70%,90%,100%{
+    width: 70%;
+  }
+}
+@media(max-width:600px){
+  nav ul {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    width: 100%;
+    height: calc(100vh 70px);
+    background: ☐ rgba(12, 15, 23, 0.95);
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 50px;
+    transition: left 0.3s ease;
+  }
+  .menu-toggle {
+    display: block;
+  }
+
+}

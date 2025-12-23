@@ -23,11 +23,11 @@
         <span class="logo-text">KASHIF RAZA</span>
       </a>
       <nav>
-        <div class="menu-toggle">
+        <div class="menu-toggle" id="menuToggle">
           <i class="fa-solid fa-bars"></i>
         </div>
-        <ul>
-          <li><a href="portfolio.html">Home</a></li>
+        <ul id="navMenu">
+          <li><a href="home.html">Home</a></li>
           <li><a href="About.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="skills.html">Skills</a></li>
@@ -94,5 +94,20 @@
         <button><a href="">Send Message</a></button>
       </div>
     </section>
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navMenu = document.querySelector("nav ul");
+
+      menuToggle.addEventListener("click", () => {
+        navMenu.classList.toggle("active");
+      });
+
+      // Menu link click par menu close
+      document.querySelectorAll("nav ul li a").forEach((link) => {
+        link.addEventListener("click", () => {
+          navMenu.classList.remove("active");
+        });
+      });
+    </script>
   </body>
 </html>
